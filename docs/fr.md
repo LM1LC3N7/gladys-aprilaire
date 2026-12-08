@@ -127,3 +127,5 @@ de `/data`.
 - Les consignes d’humidité, l’air neuf, le purificateur, les dérogations et le programme sont
   seulement affichés dans cette version.
 - Un seul thermostat par installation de l’intégration.
+
+Aprilaire et son logo sont des marques de Research Products Corporation. Cette intégration est non officielle, sans lien avec Research Products Corporation ni approuvée par Research Products Corporation.

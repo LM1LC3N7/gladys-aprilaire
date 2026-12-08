@@ -123,3 +123,5 @@ not refuse, was written since the start (it is older); it is then removed from `
 - Never tested with a real device; no North American thermostat was at hand.
 - Humidity setpoints, fresh air, air cleaner, holds and the schedule are shown only in this version.
 - One thermostat per installation of the integration.
+
+Aprilaire and its logo are trademarks of Research Products Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by Research Products Corporation.

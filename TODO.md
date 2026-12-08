@@ -2,6 +2,7 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; https://www.aprilaire.com/aprilaire-legal: displayed trademarks not usable without prior written permission; trademark notice kept
 - Version 0.1.0 set by hand in `package.json`, `package-lock.json`, the manifest and the
   `docker_image` tag. The manifest test checks the form and the agreement, never a fixed value.
 - Reference: pyaprilaire 0.9.1 (MIT, Matthew FitzGerald-Chamberlain; LICENSE read in the

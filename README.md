@@ -59,3 +59,5 @@ npm run cover         # cover.png (800x534)
 
 Apache-2.0 (see [LICENSE](LICENSE)); third-party notices in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Aprilaire and its logo are trademarks of Research Products Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by Research Products Corporation.
